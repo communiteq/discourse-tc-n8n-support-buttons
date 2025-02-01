@@ -1,0 +1,10 @@
+support_buttons_allowed_group:
+  default: "n8n_team"
+  client: true
+support_buttons_category:
+  default: "Questions"
+  client: true
+svg_icons:
+  default: "check|exclamation|minus|plus"
+  type: "list"
+  list_type: "compact"

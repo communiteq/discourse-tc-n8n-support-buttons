@@ -1,0 +1,19 @@
+en:
+  theme_metadata:
+    settings:
+      support_buttons_allowed_group: "The group that is allowed to see the support buttons."
+      support_buttons_category: "The category where the support buttons will be displayed."
+      svg_icons: "Icons for: set answered, reopen, set out of scope, remove out of scope, in that order."
+  buttons:
+    set_answered:
+      label: "Set Answered"
+      title: "Mark this topic as answered."
+    set_out_of_scope:
+      label: "Set Out of Scope"
+      title: "Mark this topic as out of scope."
+    reopen:
+      label: "Reopen"
+      title: "Mark this topic as open."
+    remove_out_of_scope:
+      label: "Remove Out of Scope"
+      title: "Remove out of scope from topic."
