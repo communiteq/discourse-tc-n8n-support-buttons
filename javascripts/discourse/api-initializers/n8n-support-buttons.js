@@ -36,7 +36,7 @@ export default apiInitializer("0.11.1", (api) => {
       this.topic.updateTags(updatedTags);
     },
     disabled() {
-      return this.get("topic.tags").includes("support-open") === false;
+      return this.topic.tags.includes("support-open") === false;
     },
     priority: 10,
     classNames: ["discourse-n8n-support-button n8n-support-button-set-answered"],
@@ -69,7 +69,7 @@ export default apiInitializer("0.11.1", (api) => {
       this.topic.updateTags(updatedTags);
     },
     disabled() {
-      return this.get("topic.tags").includes("support-out-of-scope");
+      return this.topic.tags.includes("support-out-of-scope");
     },
     priority: 8,
     classNames: ["discourse-n8n-support-button n8n-support-button-set-out-of-scope"],
@@ -99,7 +99,7 @@ export default apiInitializer("0.11.1", (api) => {
       this.topic.updateTags(updatedTags);
     },
     disabled() {
-      return this.get("topic.tags").includes("support-answered") === false;
+      return this.topic.tags.includes("support-answered") === false;
     },
     priority: 9,
     classNames: ["discourse-n8n-support-button n8n-support-button-reopen"],
@@ -124,7 +124,7 @@ export default apiInitializer("0.11.1", (api) => {
       this.topic.updateTags(updatedTags);
     },
     disabled() {
-      return this.get("topic.tags").includes("support-out-of-scope") === false;
+      return this.topic.tags.includes("support-out-of-scope") === false;
     },
     priority: 7,
     classNames: ["discourse-n8n-support-button n8n-support-button-remove-out-of-scope"],
